@@ -18,3 +18,11 @@ apk add --upgrade zsh-vcs
 ```
 apk add nerd-font
 ```
+
+## Finding font family 
+use `fc-scan`
+```
+fc-scan /usr/share/fonts/<OTF | TFF>/<font file name>
+```
+
+You will be able to see the font family if needed
